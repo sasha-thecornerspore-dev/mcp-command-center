@@ -195,6 +195,15 @@ Stack: **Electron · electron‑vite · React · TypeScript · Tailwind CSS · V
 PRs welcome — see [CONTRIBUTING.md](CONTRIBUTING.md). Good first contributions:
 add a client adapter, expand the bundled registry, or improve the system scanner probes.
 
+## 💚 Support
+
+MCP Command Center is free and local-first — no account, no telemetry, no paid tier.
+
+If it saves you time or money, you can [sponsor the work](https://github.com/sponsors/sasha-thecornerspore-dev).
+Sponsorship pays for the code-signing certificates, test hardware and record fees
+behind these tools. It buys no priority support and no influence over the roadmap —
+bug reports and issues get the same attention either way.
+
 ## 📜 License
 
 [MIT](LICENSE) © 2026 OpenClaw Community
